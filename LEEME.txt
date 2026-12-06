@@ -1,0 +1,22 @@
+MODMA | MODERN MARKETING
+
+ARCHIVOS
+- index.html: estructura y contenido de la página.
+- styles.css: diseño, colores, tipografías y adaptación a celular.
+- script.js: menú móvil, año automático y formulario que prepara un correo.
+- assets/: imágenes de referencia y logotipo vectorial SVG.
+
+CÓMO VERLA
+1. Descomprime el ZIP.
+2. Abre la carpeta modma-web.
+3. Abre index.html en Chrome, Edge o Firefox.
+
+PERSONALIZACIÓN
+- Para cambiar imágenes, reemplaza los archivos de assets conservando sus nombres, o actualiza las rutas en styles.css.
+- El logotipo está en assets/logo.svg y se puede editar como vector.
+- El correo y el enlace del mapa están en index.html.
+- El mapa muestra una búsqueda de la zona Nápoles y el botón "Ver pin exacto" abre el enlace de ubicación compartido.
+- El formulario usa mailto: no almacena datos ni envía mensajes a un servidor; abre la aplicación de correo del visitante.
+
+IMPORTANTE ANTES DE PUBLICAR
+El PDF del proyecto contiene variaciones en la escritura del domicilio. Verifica que el pin compartido corresponda a la dirección que desean mostrar. Los precios aparecen como aproximados y se presentan como referencias sujetas a cotización.
